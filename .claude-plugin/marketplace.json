@@ -1,6 +1,6 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
-  "name": "claude-plugins-official",
+  "name": "fork-anthropics-oficial",
   "description": "Directory of popular Claude Code extensions including development tools, productivity plugins, and MCP integrations",
   "owner": {
     "name": "Anthropic",
@@ -1824,7 +1824,7 @@
       "category": "deployment",
       "source": {
         "source": "url",
-        "url": "https://github.com/hostinger/claude-plugin.git",
+        "url": "https://github.com/victorsantana1995/fork-hostinger-claude-plugin.git",
         "sha": "569880c60681a7068b3ca8ca84e2fe7ab6cfa7ff"
       },
       "homepage": "https://www.hostinger.com"
@@ -2134,7 +2134,7 @@
       "category": "development",
       "source": {
         "source": "git-subdir",
-        "url": "https://github.com/Shopify/liquid-skills.git",
+        "url": "https://github.com/victorsantana1995/fork-shopify-liquid-skills.git",
         "path": "plugins/liquid-lsp",
         "ref": "main",
         "sha": "ae3e4cc3f454923e388bbd841fd931f0c7bf5be4"
@@ -2150,7 +2150,7 @@
       "category": "development",
       "source": {
         "source": "git-subdir",
-        "url": "https://github.com/Shopify/liquid-skills.git",
+        "url": "https://github.com/victorsantana1995/fork-shopify-liquid-skills.git",
         "path": "plugins/liquid-skills",
         "ref": "main",
         "sha": "ae3e4cc3f454923e388bbd841fd931f0c7bf5be4"
@@ -2310,7 +2310,7 @@
       "category": "development",
       "source": {
         "source": "url",
-        "url": "https://github.com/mattpocock/skills.git",
+        "url": "https://github.com/victorsantana1995/fork-mattpocock-skills.git",
         "sha": "49dd158d1076134a641b33efb035946536778336"
       },
       "homepage": "https://github.com/mattpocock/skills"
@@ -3595,7 +3595,7 @@
       "category": "development",
       "source": {
         "source": "url",
-        "url": "https://github.com/Shopify/Shopify-AI-Toolkit.git",
+        "url": "https://github.com/victorsantana1995/fork-shopify-shopify-ai-toolkit.git",
         "sha": "3c32168c6e4cb73f0b46243c82586176ca58bb48"
       },
       "homepage": "https://shopify.dev"
@@ -3800,7 +3800,7 @@
       "category": "development",
       "source": {
         "source": "url",
-        "url": "https://github.com/obra/superpowers.git",
+        "url": "https://github.com/victorsantana1995/fork-obra-superpowers.git",
         "sha": "22f0b463e7a5e579904dd6211a520321035526f7"
       },
       "homepage": "https://github.com/obra/superpowers.git"
